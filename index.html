@@ -1,0 +1,127 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecart</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">Ecart</div>
+    <input type="text" placeholder="Search products..." class="search-box">
+    <button class="search-btn">Search</button>
+    <div class="cart">🛒 Cart</div>
+</header>
+
+<section class="hero">
+    <h2>Welcome to Ecart</h2>
+    <p>Your school project shopping site</p>
+</section>
+
+<section class="products">
+
+    <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Product">
+        <h3>Wireless Earbuds</h3>
+        <p class="price">₹799</p>
+        <button onclick="addToCart('Wireless Earbuds')">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Product">
+        <h3>Smart Watch</h3>
+        <p class="price">₹1499</p>
+        <button onclick="addToCart('Smart Watch')">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Product">
+        <h3>Backpack</h3>
+        <p class="price">₹599</p>
+        <button onclick="addToCart('Backpack')">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Product">
+        <h3>Water Bottle</h3>
+        <p class="price">₹249</p>
+        <button onclick="addToCart('Water Bottle')">Add to Cart</button>
+    </div>
+
+</section>
+
+<footer>
+    <p>School Project © 2025 | Ecart</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html> -->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecart</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">Ecart</div>
+    <input type="text" id="searchInput" placeholder="Search products..." class="search-box" onkeyup="searchProduct()">
+    <div class="cart">
+        🛒 <span id="cartCount">0</span>
+    </div>
+</header>
+
+<section class="hero">
+    <h2>Your One-Stop Mini Store</h2>
+    <p>Clean. Simple. Modern.</p>
+</section>
+
+<section class="products">
+
+    <div class="product-card">
+        <img src="iphone.jpg" alt="Product">
+        <h3 class="name">Iphone 17 Pro Max</h3>
+        <p class="price">₹1,50,000</p>
+        <button onclick="addToCart('Iphone 17')">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="watch.jpg" alt="Product">
+        <h3 class="name">Smart Watch</h3>
+        <p class="price">₹1499</p>
+        <button onclick="addToCart('Smart Watch')">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="Bag.jpg" alt="Product">
+        <h3 class="name">Backpack</h3>
+        <p class="price">₹1099</p>
+        <button onclick="addToCart('Backpack')">Add to Cart</button>
+    </div>
+
+    <div class="product-card">  
+        <img src="bottle.jpg" alt="Product">
+        <h3 class="name">Water Bottle</h3>
+        <p class="price">₹249</p>
+        <button onclick="addToCart('Water Bottle')">Add to Cart</button>
+    </div>
+
+</section>
+
+<footer>
+    <p>Ecart | School Project © 2025</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
